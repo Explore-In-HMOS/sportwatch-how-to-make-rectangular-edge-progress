@@ -1,0 +1,7 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "Rectangular edge progress sample" },
+    { "name": "MainAbility_desc", "value": "Progress along the edge of the screen" },
+    { "name": "MainAbility_label", "value": "Edge Progress" }
+  ]
+}

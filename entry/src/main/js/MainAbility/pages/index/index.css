@@ -1,0 +1,36 @@
+/* hidden under the cover, only receives the crown */
+.crown-slider { top: 100px; left: 60px; width: 160px; height: 40px; }
+.crown-slider-cover { top: 90px; left: 50px; width: 180px; height: 60px; background-color: #000000; }
+
+.progress-empty, .round-edge-progress, .corner { background-color: #2C2C2A; }
+.progress-filled { background-color: #378ADD; }
+.round-edge-progress, .corner { stroke-width: 10px; }
+
+/* 466 x 466: GT 7, GT 7 Pro */
+.round-edge-progress { width: 466px; height: 466px; center-x: 233px; center-y: 233px; radius: 231px; start-angle: 0deg; total-angle: 360deg; }
+
+/* 408 x 480: Fit 5, Fit 5 Pro, D3 */
+.rectangular-edge-progress { width: 408px; height: 480px; }
+
+.top-edge, .top-left-edge, .top-right-edge, .bottom-edge { left: 97px; height: 10px; }
+.top-edge, .top-left-edge, .top-right-edge { top: 2px; }
+.top-edge, .bottom-edge { width: 214px; }
+.top-right-edge { left: 204px; }
+.bottom-edge { top: 468px; }
+
+.left-edge, .right-edge { top: 97px; width: 10px; height: 286px; }
+.left-edge { left: 2px; }
+.right-edge { left: 396px; }
+
+/* 4 degrees longer on each side, so the round ends fall outside the box and get clipped */
+.corner { width: 97px; height: 97px; radius: 95px; total-angle: 98deg; color: #378ADD; }
+.top-right-corner, .bottom-right-corner { left: 311px; center-x: 0px; }
+.top-left-corner, .bottom-left-corner { left: 0px; center-x: 97px; }
+.top-right-corner, .top-left-corner { top: 0px; center-y: 97px; }
+.bottom-right-corner, .bottom-left-corner { top: 383px; center-y: 0px; }
+.top-right-corner { start-angle: 356deg; }
+.bottom-right-corner { start-angle: 86deg; }
+.bottom-left-corner { start-angle: 176deg; }
+.top-left-corner { start-angle: 266deg; }
+
+.percent-label { height: 60px; text-align: center; font-size: 38px; color: #ffffff; }

@@ -1,0 +1,28 @@
+<stack style="width: {{ screenWidth }}px; height: {{ screenHeight }}px;">
+  <slider ref="crownSlider" class="crown-slider" value="{{ sliderValue }}" onchange="onCrownRotate"></slider>
+  <div class="crown-slider-cover"></div>
+
+  <progress if="{{ isRoundScreen }}" type="arc" class="round-edge-progress" percent="{{ percent }}" style="color: {{ percent > 0 ? '#378ADD' : '#2C2C2A' }};"></progress>
+
+  <stack if="{{ screenWidth > 0 && !isRoundScreen }}" class="rectangular-edge-progress">
+    <div class="top-edge progress-empty"></div>
+    <div class="top-left-edge progress-filled" style="width: {{ topLeftEdgeFilledWidth }}px;"></div>
+    <div class="top-right-edge progress-filled" style="width: {{ topRightEdgeFilledWidth }}px;"></div>
+
+    <div class="right-edge progress-empty"></div>
+    <div class="right-edge progress-filled" style="height: {{ rightEdgeFilledHeight }}px;"></div>
+
+    <div class="bottom-edge progress-filled"></div>
+    <div class="bottom-edge progress-empty" style="width: {{ bottomEdgeEmptyWidth }}px;"></div>
+
+    <div class="left-edge progress-filled"></div>
+    <div class="left-edge progress-empty" style="height: {{ leftEdgeEmptyHeight }}px;"></div>
+
+    <progress type="arc" class="corner top-right-corner" percent="{{ topRightCornerPercent }}"></progress>
+    <progress type="arc" class="corner bottom-right-corner" percent="{{ bottomRightCornerPercent }}"></progress>
+    <progress type="arc" class="corner bottom-left-corner" percent="{{ bottomLeftCornerPercent }}"></progress>
+    <progress type="arc" class="corner top-left-corner" percent="{{ topLeftCornerPercent }}"></progress>
+  </stack>
+
+  <text class="percent-label" style="width: {{ screenWidth }}px; top: {{ screenHeight / 2 - 30 }}px;">{{ percent }}%</text>
+</stack>
